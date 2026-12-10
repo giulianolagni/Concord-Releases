@@ -4,11 +4,10 @@
 
 **Voz, tela em 60 fps e cinema com os amigos, num app leve pro Windows.**
 
-<br>
+[![Versão](https://img.shields.io/github/v/release/giulianolagni/Concord-Releases?label=Vers%C3%A3o&color=2ea043&style=for-the-badge)](https://github.com/giulianolagni/Concord-Releases/releases/latest)
+[![Windows 10 / 11 (64-bit)](https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-b34646?style=for-the-badge)](https://github.com/giulianolagni/Concord-Releases/releases/latest)
 
-[![Baixar o Concord para Windows](https://img.shields.io/badge/Baixar_o_Concord-Windows_10_%2F_11-96484f?style=for-the-badge&logo=windows&logoColor=white&labelColor=1f2023)](https://github.com/giulianolagni/Concord-Releases/releases/latest)
-
-**[Baixar a última versão](https://github.com/giulianolagni/Concord-Releases/releases/latest)**
+### [⬇️ Baixar a última versão](https://github.com/giulianolagni/Concord-Releases/releases/latest)
 
 </div>
 
@@ -16,40 +15,25 @@
 
 ## O que é
 
-O Concord é um app de chamada pra galera que joga junto:
-
-- 🎙️ **Voz em grupo** com áudio limpo.
-- 🖥️ **Transmissão de tela em 60 fps**, pra mostrar o jogo do jeito que ele é.
-- 🍿 **Modo cinema**: assistam juntos a um vídeo do YouTube ou a um arquivo do PC, sincronizado pra todo mundo.
-
-## Como baixar
-
-1. Abra a **[página da última versão](https://github.com/giulianolagni/Concord-Releases/releases/latest)**.
-2. Em **Assets**, clique em **`Concord-Setup-X.Y.Z.exe`**. O `X.Y.Z` é o número da versão, por exemplo `Concord-Setup-1.14.3.exe`.
-
-Os arquivos *Source code* que aparecem logo abaixo não servem pra instalar. Você só precisa do `.exe`.
-
-> [!TIP]
-> Se o navegador avisar que o arquivo "não é baixado com frequência", escolha **Manter**. No Edge o caminho é **⋯** → **Manter** → **Mostrar mais** → **Manter mesmo assim**.
+- 🎙️ **Voz em grupo em alta qualidade** — Opus estéreo, supressão de ruído RNNoise e volume individual por pessoa.
+- 🖥️ **Compartilhamento de tela até 1440p / 60 fps** — com modo turbo na placa de vídeo (NVENC, AMF, QuickSync).
+- 🎬 **Modo Cinema** — assista junto, com as câmeras dos amigos no canto do vídeo.
+- 🎵 **Música e diversão na sala** — Spotify, bot de música do YouTube, quadro branco e atividades em grupo.
+- 🚫 **Sem conta, sem cadastro e sem anúncio.**
 
 ## Como instalar
 
-1. Abra o `Concord-Setup-X.Y.Z.exe` que você baixou.
-2. Se aparecer a tela azul **"O Windows protegeu o computador"**, clique em **Mais informações** e depois em **Executar assim mesmo**.
-3. Clique em **Avançar** e depois em **Instalar**. Não precisa ser administrador.
-4. No fim, deixe marcado **Abrir o Concord agora** e clique em **Concluir**.
+1. Baixe o `Concord-Setup-<versão>.exe` na [última release](https://github.com/giulianolagni/Concord-Releases/releases/latest) e execute (instala apenas para o seu usuário, sem pedir administrador).
+2. Como o instalador não tem assinatura paga, o Windows pode mostrar *"O Windows protegeu o computador"*: clique em **Mais informações > Executar assim mesmo**.
+3. Na primeira chamada, clique em **Permitir** se o Firewall do Windows perguntar.
 
-Pronto. O Concord ganha um atalho na Área de Trabalho e no Menu Iniciar.
+## Como funciona
 
-> [!NOTE]
-> **Por que o Windows avisa?** O instalador não tem um certificado de assinatura pago, então o SmartScreen não reconhece quem publicou. O aviso é esperado e só aparece nesta primeira instalação.
+- Voz e vídeo vão direto de PC para PC (P2P), sem passar por servidor central.
+- O código do grupo funciona como senha: basta criar um grupo ou colar o código dos amigos.
+- Atualizações automáticas leves dentro do próprio app.
 
-## Só precisa baixar uma vez
+## Requisitos e dúvidas rápidas
 
-Depois de instalado, **o Concord se atualiza sozinho**. Quando sai uma versão nova, ele baixa e instala a atualização ao ser aberto, e depois reabre por conta própria. Ninguém precisa voltar aqui pra atualizar.
-
-## Dúvidas rápidas
-
-- **Requisitos:** Windows 10 ou 11, 64 bits.
-- **Onde fica instalado:** na pasta do seu usuário (`%LOCALAPPDATA%\Programs\Concord`).
-- **Como desinstalar:** Configurações do Windows → **Aplicativos** → **Concord** → **Desinstalar**. Seu nick, sua foto e suas configurações ficam guardados, caso você instale de novo.
+- **Sistema:** Windows 10 ou Windows 11 (64-bit).
+- **"Sem conexão direta" para algum amigo?** A operadora está bloqueando P2P direto — basta configurar um servidor TURN gratuito em **Configurações > Conexão**.

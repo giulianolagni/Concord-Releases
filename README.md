@@ -2,10 +2,12 @@
 
 # Concord
 
-**Voz, tela em 60 fps e cinema com os amigos, num app leve pro Windows.**
+**Voz, tela em 60 fps e cinema com os amigos, num app leve para Windows, macOS e Linux.**
 
 [![Versão](https://img.shields.io/github/v/release/giulianolagni/Concord-Releases?label=Vers%C3%A3o&color=2ea043&style=for-the-badge)](https://github.com/giulianolagni/Concord-Releases/releases/latest)
 [![Windows 10 / 11 (64-bit)](https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-b34646?style=for-the-badge)](https://github.com/giulianolagni/Concord-Releases/releases/latest)
+[![macOS (Apple Silicon / Intel)](https://img.shields.io/badge/macOS-Apple%20Silicon%20%2F%20Intel-555555?style=for-the-badge)](https://github.com/giulianolagni/Concord-Releases/releases/latest)
+[![Linux (64-bit)](https://img.shields.io/badge/Linux-64--bit-555555?style=for-the-badge)](https://github.com/giulianolagni/Concord-Releases/releases/latest)
 
 ### [⬇️ Baixar a última versão](https://github.com/giulianolagni/Concord-Releases/releases/latest)
 
@@ -21,13 +23,49 @@
 - 🎵 **Música e diversão na sala** — Spotify, bot de música do YouTube, quadro branco e atividades em grupo.
 - 🚫 **Sem conta, sem cadastro e sem anúncio.**
 
+## Qual arquivo baixar?
+
+Todos os arquivos ficam na [última release](https://github.com/giulianolagni/Concord-Releases/releases/latest).
+
+| Sistema | Arquivo | Observação |
+| --- | --- | --- |
+| Windows | `Concord-Setup-*.exe` | Instalador para Windows 10/11 (64-bit) |
+| macOS (Apple Silicon, M1–M4) | `Concord-*-arm64.dmg` | Macs com chip da Apple |
+| macOS (Intel) | `Concord-*-x64.dmg` | Macs com processador Intel |
+| Linux (universal) | `Concord-*-x86_64.AppImage` | Funciona na maioria das distribuições (64-bit) |
+| Linux (Debian/Ubuntu) | `Concord-*-amd64.deb` | Para instalar com o gerenciador de pacotes |
+| Celular | Navegador / PWA | Não há instalador: veja [Entrar pelo celular](#entrar-pelo-celular) |
+
 ## Como instalar
 
-Baixe o instalador do seu sistema na [última release](https://github.com/giulianolagni/Concord-Releases/releases/latest):
+### Windows
 
-- **Windows:** `Concord-Setup-<versão>.exe` (instala apenas para o seu usuário, sem pedir administrador). Como o instalador não tem assinatura paga, o Windows pode mostrar *"O Windows protegeu o computador"*: clique em **Mais informações > Executar assim mesmo**. Na primeira chamada, clique em **Permitir** se o Firewall do Windows perguntar.
-- **macOS:** arquivo `.dmg`. Como não é notarizado, na primeira vez clique com o botão direito no app e escolha **Abrir** (depois confirme em **Abrir**).
-- **Linux:** `.AppImage` (dê permissão de execução e rode) ou `.deb` para distribuições baseadas em Debian/Ubuntu.
+1. Baixe o `Concord-Setup-*.exe` e execute.
+2. A instalação é só para o seu usuário, sem pedir administrador.
+3. Como o instalador não tem assinatura paga, o Windows pode mostrar *"O Windows protegeu o computador"*: clique em **Mais informações > Executar assim mesmo**.
+4. Na primeira chamada, clique em **Permitir** se o Firewall do Windows perguntar.
+
+### macOS
+
+1. Baixe o `.dmg` correspondente ao seu Mac (`arm64` para Apple Silicon, `x64` para Intel).
+2. Como o app não é notarizado, na primeira vez clique com o botão direito no Concord e escolha **Abrir** (depois confirme em **Abrir**).
+
+### Linux
+
+- **AppImage:** dê permissão de execução e rode:
+  ```sh
+  chmod +x Concord-*-x86_64.AppImage
+  ./Concord-*-x86_64.AppImage
+  ```
+- **Debian/Ubuntu (.deb):** instale pelo terminal:
+  ```sh
+  sudo apt install ./Concord-*-amd64.deb
+  ```
+
+### Celular
+
+- Abra o endereço do servidor no navegador do celular (`/mobile`, no Servidor próprio) ou a URL pública do cliente web (Grupo online). Detalhes em [Entrar pelo celular](#entrar-pelo-celular).
+- Para usar como app, escolha **Adicionar à tela inicial** no navegador.
 
 ## Entrar pelo celular
 

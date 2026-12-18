@@ -23,9 +23,17 @@
 
 ## Como instalar
 
-1. Baixe o `Concord-Setup-<versão>.exe` na [última release](https://github.com/giulianolagni/Concord-Releases/releases/latest) e execute (instala apenas para o seu usuário, sem pedir administrador).
-2. Como o instalador não tem assinatura paga, o Windows pode mostrar *"O Windows protegeu o computador"*: clique em **Mais informações > Executar assim mesmo**.
-3. Na primeira chamada, clique em **Permitir** se o Firewall do Windows perguntar.
+Baixe o instalador do seu sistema na [última release](https://github.com/giulianolagni/Concord-Releases/releases/latest):
+
+- **Windows:** `Concord-Setup-<versão>.exe` (instala apenas para o seu usuário, sem pedir administrador). Como o instalador não tem assinatura paga, o Windows pode mostrar *"O Windows protegeu o computador"*: clique em **Mais informações > Executar assim mesmo**. Na primeira chamada, clique em **Permitir** se o Firewall do Windows perguntar.
+- **macOS:** arquivo `.dmg`. Como não é notarizado, na primeira vez clique com o botão direito no app e escolha **Abrir** (depois confirme em **Abrir**).
+- **Linux:** `.AppImage` (dê permissão de execução e rode) ou `.deb` para distribuições baseadas em Debian/Ubuntu.
+
+## Entrar pelo celular
+
+- No **Servidor próprio**, abra `http://<endereço-do-servidor>/mobile` no navegador do celular para entrar na call e no chat. Em **Entrar pelo celular** no app, você encontra o link e um **QR Code** para escanear.
+- Dá para instalar o cliente como app (PWA) pela opção **Adicionar à tela inicial**.
+- No modo **Grupo online**, o cliente também pode ser aberto pela URL pública do cliente web, mostrada no mesmo modal.
 
 ## Como funciona
 
@@ -35,5 +43,5 @@
 
 ## Requisitos e dúvidas rápidas
 
-- **Sistema:** Windows 10 ou Windows 11 (64-bit).
+- **Sistema:** Windows 10 ou 11 (64-bit), macOS e Linux (64-bit).
 - **"Sem conexão direta" para algum amigo?** A operadora está bloqueando P2P direto — basta configurar um servidor TURN gratuito em **Configurações > Conexão**.

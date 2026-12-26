@@ -2,12 +2,11 @@
 
 # Concord
 
-**Voz, tela em 60 fps e cinema com os amigos, num app leve para Windows, macOS e Linux.**
+**Voz, tela em 60 fps e cinema com os amigos, num app leve para Windows.**
 
 [![Versão](https://img.shields.io/github/v/release/giulianolagni/Concord-Releases?label=Vers%C3%A3o&color=2ea043&style=for-the-badge)](https://github.com/giulianolagni/Concord-Releases/releases/latest)
 [![Windows 10 / 11 (64-bit)](https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-b34646?style=for-the-badge)](https://github.com/giulianolagni/Concord-Releases/releases/latest)
-[![macOS (Apple Silicon / Intel)](https://img.shields.io/badge/macOS-Apple%20Silicon%20%2F%20Intel-555555?style=for-the-badge)](https://github.com/giulianolagni/Concord-Releases/releases/latest)
-[![Linux (64-bit)](https://img.shields.io/badge/Linux-64--bit-555555?style=for-the-badge)](https://github.com/giulianolagni/Concord-Releases/releases/latest)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/giulianochiochetta)
 
 ### [⬇️ Baixar a última versão](https://github.com/giulianolagni/Concord-Releases/releases/latest)
 
@@ -30,10 +29,6 @@ Todos os arquivos ficam na [última release](https://github.com/giulianolagni/Co
 | Sistema | Arquivo | Observação |
 | --- | --- | --- |
 | Windows | `Concord-Setup-*.exe` | Instalador para Windows 10/11 (64-bit) |
-| macOS (Apple Silicon, M1–M4) | `Concord-*-arm64.dmg` | Macs com chip da Apple |
-| macOS (Intel) | `Concord-*-x64.dmg` | Macs com processador Intel |
-| Linux (universal) | `Concord-*-x86_64.AppImage` | Funciona na maioria das distribuições (64-bit) |
-| Linux (Debian/Ubuntu) | `Concord-*-amd64.deb` | Para instalar com o gerenciador de pacotes |
 | Celular | Navegador / PWA | Não há instalador: veja [Entrar pelo celular](#entrar-pelo-celular) |
 
 ## Como instalar
@@ -44,23 +39,6 @@ Todos os arquivos ficam na [última release](https://github.com/giulianolagni/Co
 2. A instalação é só para o seu usuário, sem pedir administrador.
 3. Como o instalador não tem assinatura paga, o Windows pode mostrar *"O Windows protegeu o computador"*: clique em **Mais informações > Executar assim mesmo**.
 4. Na primeira chamada, clique em **Permitir** se o Firewall do Windows perguntar.
-
-### macOS
-
-1. Baixe o `.dmg` correspondente ao seu Mac (`arm64` para Apple Silicon, `x64` para Intel).
-2. Como o app não é notarizado, na primeira vez clique com o botão direito no Concord e escolha **Abrir** (depois confirme em **Abrir**).
-
-### Linux
-
-- **AppImage:** dê permissão de execução e rode:
-  ```sh
-  chmod +x Concord-*-x86_64.AppImage
-  ./Concord-*-x86_64.AppImage
-  ```
-- **Debian/Ubuntu (.deb):** instale pelo terminal:
-  ```sh
-  sudo apt install ./Concord-*-amd64.deb
-  ```
 
 ### Celular
 
@@ -81,5 +59,15 @@ Todos os arquivos ficam na [última release](https://github.com/giulianolagni/Co
 
 ## Requisitos e dúvidas rápidas
 
-- **Sistema:** Windows 10 ou 11 (64-bit), macOS e Linux (64-bit).
+- **Sistema:** Windows 10 ou 11 (64-bit).
 - **"Sem conexão direta" para algum amigo?** A operadora está bloqueando P2P direto — basta configurar um servidor TURN gratuito em **Configurações > Conexão**.
+
+## Novidades
+
+Veja o que mudou em cada versão nas [notas das releases](https://github.com/giulianolagni/Concord-Releases/releases).
+
+## Apoie o projeto
+
+Se o Concord deixa suas noites com os amigos melhores, considere pagar um café para ajudar o projeto a continuar.
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/giulianochiochetta)
